@@ -1,0 +1,10 @@
+com\example\marksservice\exception\GlobalExceptionHandler.class
+com\example\marksservice\entity\MarksRecord.class
+com\example\marksservice\service\MarksService.class
+com\example\marksservice\exception\InvalidMarksException.class
+com\example\marksservice\exception\DuplicateResourceException.class
+com\example\marksservice\exception\ErrorResponse.class
+com\example\marksservice\controller\MarksController.class
+com\example\marksservice\exception\ResourceNotFoundException.class
+com\example\marksservice\MarksServiceApplication.class
+com\example\marksservice\repository\MarksRecordRepository.class
