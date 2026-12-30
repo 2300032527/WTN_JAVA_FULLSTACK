@@ -1,0 +1,10 @@
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\controller\MarksController.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\entity\MarksRecord.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\exception\DuplicateResourceException.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\exception\ErrorResponse.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\exception\GlobalExceptionHandler.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\exception\InvalidMarksException.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\exception\ResourceNotFoundException.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\MarksServiceApplication.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\repository\MarksRecordRepository.java
+c:\day3\microservices\marks-service\src\main\java\com\example\marksservice\service\MarksService.java
