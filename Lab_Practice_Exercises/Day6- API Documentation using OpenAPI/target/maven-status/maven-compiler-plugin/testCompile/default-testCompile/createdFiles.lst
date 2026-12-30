@@ -1,0 +1,3 @@
+com\example\studentmanagement\controller\StudentControllerMockMvcTest.class
+com\example\studentmanagement\StudentManagementApplicationTests.class
+com\example\studentmanagement\service\StudentServiceTest.class
