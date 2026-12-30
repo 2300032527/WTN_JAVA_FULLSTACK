@@ -1,1 +1,0 @@
-pagination -sorting-relationships

@@ -1,4 +1,0 @@
-created custom exceptions:
-StudentNotFoundException
-DuplicateStudentException
-InvalidMarksException
